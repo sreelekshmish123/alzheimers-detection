@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+     <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <style>
+        *{
+    padding: 0px;
+    margin:0px;
+}
+.main-container{
+    margin:0px;
+    padding: 0px;
+    background-color: black;
+    /* min-width: 100vw; */
+    min-height: 100vh;
+    position: relative;
+}
+/* .blur-circle1{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to bottom,white,pink);
+    border-radius: 50%;
+    filter:blur(120px);
+    position: absolute;
+    left: 10%;
+    top:20%;
+    transform: translate(50%); 
+}
+.blur-circle2{
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(to bottom,white,pink);
+    border-radius: 50%;
+    filter:blur(100px);
+    position: absolute;
+    right: 10%;
+    top:20%;
+    transform: translate(50%); 
+} */
+body {
+    font-family: 'Open Sans', sans-serif;
+  }
+  a {
+    text-decoration: none;
+  }
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  /* Small */
+  @media (min-width: 768px) {
+    .container {
+      width: 750px;
+    }
+  }
+  /* Medium */
+  @media (min-width: 992px) {
+    .container {
+      width: 970px;
+    }
+  }
+  /* Large */
+  @media (min-width: 1200px) {
+    .container {
+      width: 1170px;
+    }
+  }
+  /* End Global Rules */
+  
+  /* Start Landing Page */
+  .landing-page header {
+    min-height: 80px;
+    display: flex;
+  }
+  @media (max-width: 767px) {
+    .landing-page header {
+      min-height: auto;
+      display: initial;
+    }
+  }
+  .landing-page header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  @media (max-width: 767px) {
+    .landing-page header .container {
+      flex-direction: column;
+      justify-content: center;
+    }
+  }
+  .landing-page header .logo {
+    color: #5d5d5d;
+    font-style: italic;
+    text-transform: uppercase;
+    font-size: 20px;
+  }
+  @media (max-width: 767px) {
+    .landing-page header .logo {
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+  }
+  .landing-page header .links {
+    display: flex;
+    align-items: center;
+  }
+  @media (max-width: 767px) {
+    .landing-page header .links {
+      text-align: center;
+      gap: 10px;
+    }
+  }
+  .landing-page header .links li {
+    margin-left: 30px;
+    color: #5d5d5d;
+    cursor: pointer;
+    transition: .3s;
+  }
+  @media (max-width: 767px) {
+    .landing-page header .links li {
+      margin-left: auto;
+    }
+  }
+  .landing-page header .links li:last-child {
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: #FFF;
+    /* background-color: #6c63ff; */
+  }
+  .landing-page header .links li:not(:last-child):hover {
+    color: #6c63ff;
+  }
+  .landing-page .content .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 140px;
+    min-height: calc(100vh - 80px);
+  }
+  @media (max-width: 767px) {
+    .landing-page .content .container {
+      gap: 0;
+      min-height: calc(100vh - 101px);
+      justify-content: center;
+      flex-direction: column-reverse;
+    }
+  }
+  @media (max-width: 767px) {
+    .landing-page .content .info {
+      text-align: center;
+      margin-bottom: 15px 
+    }
+  }
+  .landing-page .content .info h1 {
+    color: #bbbbbb;
+    font-size: 44px;
+  }
+  .landing-page .content .info p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 15px;
+    color: #b3b3b3;
+  }
+  .landing-page .content .info button {
+    border: 0;
+    border-radius: 20px;
+    padding: 12px 30px;
+    margin-top: 30px;
+    cursor: pointer;
+    color: #FFF;
+    background-color: #6c63ff;
+  }
+  .landing-page .content .image img {
+    max-width: 100%;
+  }
+  /* End Landing Page */
+
+  .main-image{
+    /* mix-blend-mode:exclusion */
+    width: 900px;
+    height: 400px;
+  }
+   h1,p{
+    color:white;
+  }
+
+
+/* Section header styling */
+h2 {
+    font-size: 2.5rem;
+    color: #9bb1be;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+h4 {
+    font-size: 1.8rem;
+    color: #fafafa;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #9b9494;
+    margin-bottom: 20px;
+}
+
+/* List styling */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: #dcabab;
+}
+
+/* Container class for proper alignment */
+#container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* Dark-themed sections */
+.bg-dark-secondary {
+    background-color: #1f3d4e;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.bg-dark-secondary p, .bg-dark-secondary ul, .bg-dark-secondary h4 {
+    color: white;
+}
+
+/* Image styling */
+
+/* Footer styling
+footer {
+    background-color: #1f3d4e;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 1rem;
+} */
+
+/* Buttons (if needed for interactive features) */
+button {
+    background-color: #007BFF;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* For responsiveness */
+@media (max-width: 768px) {
+    h2 {
+        font-size: 2rem;
+    }
+
+    h4 {
+        font-size: 1.5rem;
+    }
+
+    #container {
+        width: 95%;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    h4 {
+        font-size: 1.3rem;
+    }
+
+    /* p {
+        font-size: 0.9rem;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    } */
+}
+
+    </style>
+  </head>
+  <body>
+      {% load static %}
+   
+    <div class="main-container">
+          <!-- Start Landing Page -->
+      <div class="landing-page">
+        <header >
+          <div class="container">
+            <a href="{% url 'main' %}" class="logo" style="text-decoration: none;font-size:xx-large;font-family: 'Times New Roman', Times, serif;">Mind<b>Guard </b></a>
+            <ul class="links" >
+              <li><a href="{% url 'main' %}" style="text-decoration: none;color: white;"> Home</a> </li>
+              <li><a href="{% url 'upro' %}" style="text-decoration: none;color: white;"> Profile</a> </li>
+              <li><a href="{% url 'tip' %}" style="text-decoration: none;color: white;">Tips</a></li>
+              <li><a href="{% url 'check' %}" style="text-decoration: none;color: white;">Check up</a></li>
+              <li><a href="{% url 'log' %}" style="text-decoration: none;color: white;">Log Out</a></li>
+            </ul>
+          </div>
+        </header>
+        {% block base %}
+        <div class="content">
+          <div class="container">
+            <div class="info">
+              <h1>Alzheimer's Disease Prediction and Early Detection</h1>
+              <p>Alzheimer's disease is a complex, progressive neurodegenerative condition affecting millions of people worldwide. Characterized by cognitive decline, memory loss, and behavioral changes, Alzheimer's disease presents a significant challenge for patients, families, and healthcare systems. While there is no cure yet, understanding early warning signs and utilizing predictive tools can aid in diagnosis, timely intervention, and symptom management, ultimately enhancing the quality of life.</p>
+              <!-- <button>Button name</button> -->
+            </div>
+            <div class="image">
+              <img class="main-image" src="https://cdni.iconscout.com/illustration/premium/thumb/businessman-working-using-vr-tech-3840669-3202986.png?f=webp">
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      <!-- End Landing Page -->
+    </div>
+    
+    <section class="pb-5 pt-5 bg-dark-secondary text-white">
+      <header>
+          <h2 class="text-center mb-4">Alzheimer's Disease Information</h2>
+      </header>
+      <div class="container" id="container">
+          <h4>What is Alzheimer's Disease?</h4>
+          <p>
+              Alzheimer's disease is a progressive neurodegenerative disorder that affects memory, thinking, and behavior. It is the most common cause of dementia and typically worsens over time, leading to severe cognitive decline. Alzheimer's is characterized by the accumulation of amyloid plaques and tau tangles in the brain, which disrupt normal brain function.
+          </p>
+          <h4>Common Symptoms</h4>
+          <ul>
+              <li>Memory loss: Difficulty remembering recent events, conversations, or appointments.</li>
+              <li>Confusion: Losing track of time, forgetting where they are, or not recognizing familiar places.</li>
+              <li>Difficulty in problem-solving: Trouble planning, following instructions, or solving simple problems.</li>
+              <li>Disorientation: Confusion about time, dates, or places.</li>
+              <li>Changes in mood and behavior: Increased anxiety, depression, or irritability.</li>
+          </ul>
+          <img src="{% static 'images/symptoms.jpg' %}" alt="" height="650px" width="700px" style="margin-left: 100px;">
+          <h4>Treatment and Management</h4>
+          <p>
+              Although there is no cure for Alzheimer's disease, treatments such as medication, cognitive therapies, and lifestyle changes can help manage symptoms and slow progression. Medications like cholinesterase inhibitors may help improve memory and cognitive function in the early stages.
+          </p>
+          <h4>Further Resources</h4>
+          <p>
+              For more information about Alzheimer's disease, its symptoms, and available treatments, visit reputable resources like the <a href="https://www.alz.org/">Alzheimer's Association</a>.
+          </p>
+          <h4>What is the difference between Alzheimer’s and dementia?</h4>
+          <p>
+            Dementia describes the state of a person’s mental function. It’s not a specific disease. It’s a decline in mental function from a previously higher level that’s severe enough to interfere with daily living.
+
+                    </p>
+          <h4> A person with dementia has two or more of these specific difficulties, including a change or decline in: </h4>
+          <ul>
+              <li>Memory.</li>
+              <li>Reasoning and handling of complex tasks.</li>
+              <li>Language.</li>
+              <li>Understanding visual form and space relationship..</li>
+              <li>Behavior and personality.</li>
+          </ul>
+          <p>
+            Dementia ranges in severity. In the mildest stage, you may notice a slight decline in your mental functioning and require some assistance on daily tasks. At the most severe stage, a person depends completely on others for help with simple daily tasks.
+
+            Dementia develops when infections or diseases impact the parts of your brain involved with learning, memory, decision-making or language. Alzheimer’s disease is the most common cause of dementia, accounting for at least two-thirds of dementia cases in people 65 and older.          
+          </p>
+          <h4>Other common causes of dementia include: </h4>
+          <ul>
+              <li>Vascular dementia.</li>
+              <li>Dementia with Lewy bodies.</li>
+              <li>Frontotemporal dementia.</li>
+              <li>Dementia due to Parkinson’s disease.</li>
+          </ul>
+      </div>
+      <header>
+          <h2 class="text-center mb-4 mt-5">How Our Prediction Tool Works</h2>
+      </header>
+      <div class="container">
+          <p>
+              Our Alzheimer's disease prediction tool uses advanced AI and machine learning algorithms to assess various risk factors, symptoms, and medical history to predict the likelihood of developing Alzheimer's. The tool is designed to assist healthcare professionals in making early diagnoses and planning personalized care strategies.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">The Importance of Early Detection</h2>
+      </header>
+      <div class="container" id="container">
+          <p>
+              Early detection of Alzheimer's disease is crucial for slowing down the progression of symptoms and improving the quality of life for patients. With early intervention, treatments can be more effective, and patients can plan ahead for their future care and needs.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Using AI and Machine Learning for Alzheimer's Prediction</h2>
+      </header>
+      <div class="container" id="container">
+          <p>
+              Our Alzheimer's prediction tool uses AI and machine learning models that analyze vast amounts of medical data, genetic information, and cognitive test results to predict Alzheimer's risk. These technologies help identify patterns and risk factors that might not be immediately visible to clinicians.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Features of Our Alzheimer's Prediction Tool</h2>
+      </header>
+      <div class="container" id="container">
+          <ul>
+              <li>Risk assessment based on genetic, medical, and lifestyle data.</li>
+              <li>Interactive interface for healthcare professionals to input patient data.</li>
+              <li>Accurate prediction results using machine learning models trained on large datasets.</li>
+              <li>Regular updates as new research becomes available.</li>
+          </ul>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Recognizing Symptoms and Warning Signs</h2>
+      </header>
+      <div class="container" id="container">
+          <p>
+              It's important to recognize the early warning signs of Alzheimer's disease, which include memory loss, confusion, and difficulty with tasks that require concentration. Being aware of these signs allows individuals to seek early medical advice and start interventions that may help manage symptoms.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Lifestyle Choices for Reducing Alzheimer’s Risk</h2>
+      </header>
+      <div class="container">
+          <p>
+              While there is no known way to prevent Alzheimer's disease, adopting a healthy lifestyle can reduce the risk of developing it. This includes regular physical activity, a balanced diet rich in antioxidants and omega-3 fatty acids, mental stimulation through activities like reading or puzzles, and maintaining social connections.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Support and Resources for Patients and Caregivers</h2>
+      </header>
+      <div class="container" id="container">
+          <p>
+              Alzheimer's patients and their caregivers can find support through various organizations, online communities, and local support groups. Resources such as counseling, respite care, and educational materials can help families navigate the challenges of living with Alzheimer's.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Latest Research and Advancements in Alzheimer’s Disease</h2>
+      </header>
+      <div class="container" id="container">
+          <p>
+              Researchers are continually exploring new treatments, diagnostic tools, and preventive strategies for Alzheimer's disease. Advances in genetics, neuroimaging, and drug development are promising, offering hope for more effective treatments in the near future.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Stages of Alzheimer's Disease</h2>
+      </header>
+      <div>
+          <img src="{% static 'images/4.jpg' %}" alt="" height="450px" width="900px" style="margin-left: 300px;">
+      </div>
+      <div class="container mt-4" id="container">
+          <h4>1. Early Stage (Mild Alzheimer's):</h4>
+          <p>
+              In the early stage, symptoms may be subtle and include mild memory loss and confusion. Individuals may experience difficulty with everyday tasks, such as remembering appointments or managing finances.
+          </p>
+          <h4>2. Middle Stage (Moderate Alzheimer's):</h4>
+          <p>
+              In the middle stage, symptoms become more noticeable and may include increased forgetfulness, confusion, difficulty recognizing family members, and trouble with daily activities such as dressing and eating.
+          </p>
+          <h4>3. Late Stage (Severe Alzheimer's):</h4>
+          <p>
+              In the late stage, individuals lose the ability to communicate and become completely dependent on caregivers for daily activities. Physical abilities decline, and individuals may require assistance with walking, eating, and personal hygiene.
+          </p>
+      </div>
+      <div>
+        <img src="{% static 'images/guide.jpg' %}" alt="" height="450px" width="900px" style="margin-left: 300px;">
+    </div>
+      <header>
+          <h2 class="text-center mb-4 mt-5">Types of Alzheimer's Disease</h2>
+      </header>
+      <div>
+          <img src="{% static 'images/types.png' %}" alt="" height="450px" width="700px" style="margin-left: 400px;">
+      </div>
+      <div class="container mt-5" >
+        <div class="container mt-5" id="container">
+          <h4>1. Early-Onset Alzheimer's Disease:</h4>
+          <p>
+              Early-onset Alzheimer's occurs in individuals under the age of 65 and may be influenced by genetic factors. It often progresses more quickly than late-onset Alzheimer's.
+          </p>
+          <h4>2. Late-Onset Alzheimer's Disease:</h4>
+          <p>
+              Late-onset Alzheimer's is the most common form and typically occurs after the age of 65. It is influenced by a combination of genetic, environmental, and lifestyle factors.
+          </p>
+      </div>
+  
+      <header>
+          <h2 class="text-center mb-4 mt-5">Characteristics</h2>
+      </header>
+      <div>
+          <img src="{% static 'images/chara.png' %}" alt="" height="550px" width="900px" style="margin-left: 100px;">
+      
+      </div>
+  </section>
+  
+  <footer class="text-white pt-3 pb-3">
+      <div class="text-center container d-flex align-items-center justify-content-between">
+          <p style="margin-left: 400px;">&copy; 2024 Alzheimer's Disease Information Center</p>
+      </div>
+  </footer>
+  {% endblock base %}
+
+
+
+    
+  </body>
+</html>

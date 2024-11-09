@@ -1,0 +1,53 @@
+{% extends 'main.html' %}
+{% load static %}
+
+{% block base %}
+
+
+<link rel="stylesheet" href="{% static 'css/pro_pic.css' %}">
+<div class="row" style="width: 100%;" >
+    {% block profile %}
+    <div class="col"></div>
+
+    <div class="col ml-5 mt-1" >
+      <h1 class="text-center text-white" style=" letter-spacing: 1px;font-family:'Times New Roman', Times, serif;font-weight: bold;">Profile</h1>
+        <div class="card" style="width: 100%;height: 430px;">
+          <div class="row">
+            <div class="col"></div>
+            <div class="col">
+                <div class="container">
+                <div class="row">
+                    <div class="col"></div>
+                    <div class="col">
+                        <img class="card-img-top rounded-circle mt-5" src="{% static 'images/pic.jpg' %}" alt="Card image cap" width="60px" style="height: 250px;">
+                    </div>
+                    <div class="col"></div>
+                </div>
+
+                
+                </div>
+                
+          </div>
+           <div class="col"></div>
+          </div>
+            <div class="card-body">
+              <h5 class="card-title">Name : {{ data.first_name}} {{ data.last_name}}</h5>
+              <h6 class="card-text">Email : {{ data.email }}</h6>
+            </div>
+            <ul class="list-group list-group-flush">
+             
+              <!-- <li class="list-group-item mb-5">Email : {{ request.user.email }}</li> -->
+              <li class="list-group-item mb-5">Phone : {{request.user.phone}}</li>
+           
+            </ul>
+           
+          </div>
+
+    </div>
+    {% endblock profile %}
+    <div class="col"></div>
+
+</div>
+
+
+{% endblock base %}
